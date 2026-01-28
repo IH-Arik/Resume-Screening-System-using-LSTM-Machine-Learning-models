@@ -27,6 +27,8 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 
+import utils.transport
+import utils.session
 class ModelTrainer:
     """
     A comprehensive model trainer for resume classification.
